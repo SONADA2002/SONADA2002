@@ -5,7 +5,7 @@
 
 - 🔭 I’m currently working on [TCC](https://athos-ferraz.itch.io/trem-das-3)
 
-- 🌱 I’m currently learning **WebDesign**
+- 🎓 I’m graduated at **Vancouver Film School**
 
 - 👨‍💻 All of my projects are available at [https://itch.io/c/3440591/college-projects](https://itch.io/c/3440591/college-projects)
 
