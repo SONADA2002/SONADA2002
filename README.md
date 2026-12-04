@@ -3,11 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sonada2002&label=Profile%20views&color=00cc47&style=flat" alt="sonada2002" /> </p>
 
-- 🔭 I’m currently working on [TCC](https://athos-ferraz.itch.io/trem-das-3)
-
 - 🎓 I’m graduated at **Vancouver Film School**
 
-- 👨‍💻 All of my projects are available at [https://itch.io/c/3440591/college-projects](https://itch.io/c/3440591/college-projects)
+- 👨‍💻 All of my projects are available at my [**Itch.io**](https://itch.io/c/3440591/college-projects)
+
+- 🌐 To access my portfolio press [**here**](https://jvsonodarezende.com)
 
 - 📫 How to reach me **jvsonodarezende@gmail.com**
 
