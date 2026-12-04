@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sonada2002&label=Profile%20views&color=00cc47&style=flat" alt="sonada2002" /> </p>
 
-- 🎓 I’m graduated at **Vancouver Film School**
+- 🎓 I graduated at **Vancouver Film School**
 
 - 👨‍💻 All of my projects are available at my [**Itch.io**](https://itch.io/c/3440591/college-projects)
 
